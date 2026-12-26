@@ -1,6 +1,5 @@
 
-const API_URL = "http://127.0.0.1:8000";
-
+const API_URL = "https://twiggy-genie-2bbx.onrender.com";
 let authToken = localStorage.getItem("twiggy_token");
 let confirmationId = sessionStorage.getItem("twiggy_confirmation_id");
 let isProcessing = false;
