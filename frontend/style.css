@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f6f8;
+    min-height: 100vh;
+    color: #222;
+}
+
+.app {
+    max-width: 1200px;
+    margin: auto;
+    padding: 25px;
+}
+
+header {
+    background: #fc8019;
+    color: white;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+}
+
+.chat-section,
+.cart-section {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.chat-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 15px;
+}
+
+.status {
+    color: green;
+    font-size: 13px;
+}
+
+.chat-box {
+    height: 420px;
+    overflow-y: auto;
+    overflow-anchor: auto;
+    padding: 20px 5px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Keep every chat message visible */
+.message {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    animation: none !important;
+    transition: none !important;
+
+    padding: 12px 15px;
+    border-radius: 10px;
+    margin-bottom: 0;
+    max-width: 85%;
+    line-height: 1.5;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    flex-shrink: 0;
+}
+
+.bot {
+    background: #f1f1f1;
+    margin-right: auto;
+    color: #222;
+}
+
+.user {
+    background: #fc8019;
+    color: white;
+    margin-left: auto;
+}
+
+.input-area {
+    display: flex;
+    gap: 10px;
+}
+
+.input-area input {
+    flex: 1;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+}
+
+button {
+    background: #fc8019;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #e66e0c;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.cart-section h2 {
+    margin-bottom: 20px;
+}
+
+.cart-total {
+    border-top: 1px solid #eee;
+    padding: 15px 0;
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+#refreshCart {
+    width: 100%;
+}
+
+@media (max-width: 750px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+
+    .chat-box {
+        height: 350px;
+    }
+}

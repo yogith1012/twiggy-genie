@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Twiggy Genie | Food Ordering Assistant</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .container[hidden] {
+            display: none !important;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- HEADER -->
+        <header>
+            <h1>🍽️ Twiggy Genie</h1>
+            <p>Your smart food ordering assistant</p>
+        </header>
+
+        <!-- CHAT AND CART -->
+        <main class="container" id="mainContainer">
+
+            <!-- CHAT SECTION -->
+            <section class="chat-section">
+
+                <div class="chat-header">
+                    <h2>Genie Chat</h2>
+                    <span class="status">● Online</span>
+                </div>
+
+                <div id="chatBox" class="chat-box">
+                    <div class="message bot">
+                        Hello! 👋 Welcome to Twiggy Genie.
+                        <br>
+                        What would you like to eat today?
+                    </div>
+                </div>
+
+                <div class="input-area">
+
+                    <input
+                        type="text"
+                        id="userInput"
+                        placeholder="Ask me to find food..."
+                        autocomplete="off"
+                    >
+
+                    <button type="button" id="sendBtn">
+                        Send
+                    </button>
+
+                </div>
+
+            </section>
+
+            <!-- CART SECTION -->
+            <aside class="cart-section">
+
+                <h2>🛒 Your Cart</h2>
+
+                <div id="cartItems">
+                    <p>Your cart is empty.</p>
+                </div>
+
+                <div class="cart-total">
+                    <strong>
+                        Total: ₹<span id="cartTotal">0</span>
+                    </strong>
+                </div>
+
+                <button type="button" id="refreshCart">
+                    Refresh Cart
+                </button>
+
+            </aside>
+
+        </main>
+
+    </div>
+
+    <!-- MAIN JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
